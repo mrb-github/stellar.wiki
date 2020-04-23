@@ -12,8 +12,8 @@ Notes of in depth learning of Stellar/Lumens
 10. Ledger entries are verified every 5 seconds (against 10 min and 6 confirmation, almost an hour for Bitcoin)
 11. Algorithm is Based on Proof of Work method (similar to BTC)
 12. Ledger stores - 2 key items - 
-      a. number of lumens/$/Peso
-      b. what transaction(tx) to be performed
+      1. a. number of lumens/$/Peso
+      2.  b. what transaction(tx) to be performed
 13. Every 5 second the both of these parameters are verified across all accounts(changes?)
 14.  
 

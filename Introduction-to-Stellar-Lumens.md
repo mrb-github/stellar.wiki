@@ -12,17 +12,17 @@ Notes of in depth learning of Stellar/Lumens
 10. Ledger entries are verified every 5 seconds (against 10 min and 6 confirmation, almost an hour for Bitcoin)
 11. Algorithm is Based on Proof of Work method (similar to BTC)
 12. Ledger stores - 2 key items - 
-      1. a. number of lumens/$/Peso
-      2.  b. what transaction(tx) to be performed
+      1. number of lumens/$/Peso
+      2. what transaction(tx) to be performed
 13. Every 5 second the both of these parameters are verified across all accounts(changes?)
 14. Computers that run the stellar algo are called nodes(similar to btc)
 15. Has API that supports well defined functions
 16. Support for the following languages
-1.  1. Java SDK 
-1.  2. Python
-1.  3. C# .NET Core 2.0
-1.  4. Ruby
-1.  5. iOS & macOS
-1.  6. Scala
-1.  7. C++
+1. 1. * 1.  1. Java SDK 
+1. 1. * 1.  2. Python
+1. 1. * 1.  3. C# .NET Core 2.0
+1. 1. * 1.  4. Ruby
+1. 1. * 1.  5. iOS & macOS
+1. 1. * 1.  6. Scala
+1. 1. * 1.  7. C++
 

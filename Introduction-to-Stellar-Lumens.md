@@ -18,11 +18,11 @@ Notes of in depth learning of Stellar/Lumens
 14. Computers that run the stellar algo are called nodes(similar to btc)
 15. Has API that supports well defined functions
 16. Support for the following languages
- 1. Java SDK 
- 2. Python
- 3. C# .NET Core 2.0
- 4. Ruby
- 5. iOS & macOS
- 6. Scala
- 7. C++
+1.  1. Java SDK 
+1.  2. Python
+1.  3. C# .NET Core 2.0
+1.  4. Ruby
+1.  5. iOS & macOS
+1.  6. Scala
+1.  7. C++
 

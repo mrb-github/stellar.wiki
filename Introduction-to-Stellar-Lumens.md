@@ -25,6 +25,7 @@ Notes of in depth learning of Stellar/Lumens
        5. iOS & macOS
        6. Scala
        7. C++ 
+16-A. Of these Java, Go and Javascript are maintained by stellar.org
 17. Some of the functions are:
 * Create Account
 * Payment

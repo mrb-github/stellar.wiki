@@ -1,0 +1,13 @@
+Notes of in depth learning of Stellar/Lumens 
+
+1. Stellar is the network
+2. Lumens are the tokens
+3. XLM is short form
+4. Pegged to fiat currency
+5. Anyone from any country can create a lumen for the country
+6. Created in 2015
+7. Foundation managing Stellar is : Stellar Development Foundation (SDF) - A non-profit
+8. Stellar code is open source(similar to many other crypto currencies)
+9. Algorithm is called Stellar Consensus Protocol (SCP)
+10. Ledger entries are verified every 5 seconds (against 10 min and 6 confirmation, almost an hour for Bitcoin)
+

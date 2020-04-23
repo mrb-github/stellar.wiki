@@ -20,10 +20,10 @@ Notes of in depth learning of Stellar/Lumens
 16. Support for the following languages
 
 1. Java SDK 
-1. Python
-1. C# .NET Core 2.0
-1. Ruby
-1. iOS & macOS
-1. Scala
-1. C++
+2. Python
+3. C# .NET Core 2.0
+4. Ruby
+5. iOS & macOS
+6. Scala
+7. C++
 

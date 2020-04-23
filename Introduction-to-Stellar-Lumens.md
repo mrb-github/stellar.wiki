@@ -16,4 +16,13 @@ Notes of in depth learning of Stellar/Lumens
       2.  b. what transaction(tx) to be performed
 13. Every 5 second the both of these parameters are verified across all accounts(changes?)
 14. Computers that run the stellar algo are called nodes(similar to btc)
+15. Has API that supports well defined functions
+16. Support for the following languages
+1. Java SDK 
+2. Python
+3. C# .NET Core 2.0
+4. Ruby
+5. iOS & macOS
+6. Scala
+7. C++
 

@@ -25,4 +25,18 @@ Notes of in depth learning of Stellar/Lumens
        5. iOS & macOS
        6. Scala
        7. C++ 
+17. Some of the functions are:
+* Create Account
+* Payment
+* Path Payment Strict Send
+* Path Payment Strict Receive
+* Manage Buy Offer
+* Manage Sell Offer
+* Create Passive Sell Offer
+* Set Options
+* Change Trust
+* Allow Trust
+* Account Merge
+* Manage Data
+* Bump Sequence
 

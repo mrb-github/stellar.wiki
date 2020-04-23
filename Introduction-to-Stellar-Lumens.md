@@ -15,5 +15,5 @@ Notes of in depth learning of Stellar/Lumens
       1. a. number of lumens/$/Peso
       2.  b. what transaction(tx) to be performed
 13. Every 5 second the both of these parameters are verified across all accounts(changes?)
-14.  
+14. Computers that run the stellar algo are called nodes(similar to btc)
 
